@@ -1,0 +1,6 @@
+{
+  "name": "Paws & Home - Pet Boarding & House Sitting Network",
+  "description": "A modern, trusted house sitting and pet boarding platform connecting pet owners with verified sitters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

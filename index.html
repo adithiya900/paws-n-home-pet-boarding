@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paws & Home - Trusted House Sitting & Pet Boarding Network</title>
+  <meta name="description" content="Connect with verified, loving pet sitters and house sitters in your neighborhood. Real-time updates, background-checked caregivers, and 100% peace of mind.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col font-sans transition-colors duration-300">
+
+  <!-- Navigation Bar -->
+  <header id="main-navbar" class="sticky top-0 z-40 glass-nav border-b border-slate-200/80 dark:border-slate-800 transition-all duration-300 py-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        
+        <!-- Brand Logo -->
+        <a href="index.html" class="flex items-center gap-2.5 group no-underline">
+          <div class="w-10 h-10 rounded-2xl bg-teal-600 text-white flex items-center justify-center text-xl shadow-md shadow-teal-600/30 group-hover:scale-105 transition-transform">
+            <i class="fa-solid fa-paw"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none">Paws<span class="text-teal-600 dark:text-teal-400">&</span>Home</span>
+            <span class="text-[10px] font-bold tracking-widest text-slate-500 dark:text-slate-400 uppercase">Pet Care Network</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-700 dark:text-slate-300">
+          <a href="index.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Home</a>
+          <a href="about.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">About Us</a>
+          <a href="services.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Services</a>
+          <a href="find-sitter.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Find a Pet Sitter</a>
+          <a href="become-sitter.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Become a Sitter</a>
+          <a href="pricing.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Pricing</a>
+          <a href="contact.html" class="nav-link hover:text-teal-600 dark:hover:text-teal-400 transition-colors py-1">Contact</a>
+        </nav>
+
+        <!-- Right Action Buttons -->
+        <div class="flex items-center gap-3">
+          <!-- Dark/Light Theme Toggle -->
+          <button type="button" class="theme-toggle-btn w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center transition-colors focus:outline-none" aria-label="Toggle theme">
+            <i class="fa-solid fa-sun text-amber-400 text-lg theme-icon-sun hidden"></i>
+            <i class="fa-solid fa-moon text-slate-600 text-lg theme-icon-moon"></i>
+          </button>
+
+          <!-- CTA Button -->
+          <a href="find-sitter.html" class="hidden sm:inline-flex px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-sm shadow-md shadow-teal-600/20 transition-all hover:shadow-lg no-underline items-center gap-2">
+            <i class="fa-solid fa-magnifying-glass"></i> Find a Sitter
+          </a>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center justify-center text-lg focus:outline-none" aria-label="Open navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 pb-2 space-y-2 text-sm font-semibold">
+        <a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Home</a>
+        <a href="about.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">About Us</a>
+        <a href="services.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Services</a>
+        <a href="find-sitter.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Find a Pet Sitter</a>
+        <a href="become-sitter.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Become a Pet Sitter</a>
+        <a href="pricing.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Pricing</a>
+        <a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200">Contact</a>
+        <div class="pt-2">
+          <a href="find-sitter.html" class="block w-full py-2.5 text-center rounded-xl bg-teal-600 text-white font-bold text-sm shadow-md">
+            Find a Pet Sitter Now
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+
+    <!-- HERO SECTION -->
+    <section class="relative py-12 md:py-20 lg:py-24 overflow-hidden bg-gradient-to-b from-teal-50/60 via-slate-50 to-slate-50 dark:from-slate-900 dark:via-slate-900 dark:to-slate-900">
+      <!-- Subtle Decorative Circles -->
+      <div class="absolute -top-24 -right-24 w-96 h-96 bg-teal-400/10 dark:bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute bottom-0 -left-24 w-80 h-80 bg-amber-400/10 dark:bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Hero Text Column -->
+          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-100/80 dark:bg-teal-900/40 border border-teal-200 dark:border-teal-800 text-teal-800 dark:text-teal-300 text-xs font-bold uppercase tracking-wider">
+              <i class="fa-solid fa-shield-heart text-teal-600 dark:text-teal-400"></i> #1 Rated Pet & House Sitting Community
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight leading-none">
+              Trusted Care for Your <span class="text-teal-600 dark:text-teal-400">Home & Pets</span>
+            </h1>
+
+            <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+              Connect with background-checked, passionate local caregivers for house sitting, overnight boarding, and daily walks. Enjoy peace of mind with real-time updates and $1M insurance coverage.
+            </p>
+
+            <!-- CTA Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+              <a href="find-sitter.html" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-base shadow-xl shadow-teal-600/30 transition-all hover:scale-105 no-underline text-center flex items-center justify-center gap-2">
+                <i class="fa-solid fa-magnifying-glass"></i> Find a Pet Sitter
+              </a>
+              <a href="become-sitter.html" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 border border-slate-200 dark:border-slate-700 font-bold text-base shadow-md transition-all no-underline text-center flex items-center justify-center gap-2">
+                <i class="fa-solid fa-user-plus text-teal-600"></i> Become a Pet Sitter
+              </a>
+            </div>
+
+            <!-- Trust Stats Badge Row -->
+            <div class="pt-8 grid grid-cols-3 gap-4 border-t border-slate-200/80 dark:border-slate-800 max-w-lg mx-auto lg:mx-0">
+              <div>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">10,000+</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Happy Pet Parents</span>
+              </div>
+              <div>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">5,000+</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Verified Sitters</span>
+              </div>
+              <div>
+                <span class="block text-2xl sm:text-3xl font-extrabold text-teal-600 dark:text-teal-400">4.9 ★</span>
+                <span class="text-xs font-semibold text-slate-500 dark:text-slate-400">Average Rating</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image & Badge Column -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-md lg:max-w-none rounded-3xl overflow-hidden shadow-2xl border-4 border-white dark:border-slate-800 animate-float">
+              <img src="/src/assets/images/pet_sitting_hero_1786168526071.jpg" alt="Pet sitter with dog in living room" class="w-full h-[420px] object-cover" referrerPolicy="no-referrer">
+              
+              <!-- Floating Card Badge 1 -->
+              <div class="absolute top-6 left-6 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 flex items-center justify-center text-lg font-bold">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-900 dark:text-white">100% Verified Sitters</span>
+                  <span class="text-[10px] text-slate-500 dark:text-slate-400">Background Checked & Trained</span>
+                </div>
+              </div>
+
+              <!-- Floating Card Badge 2 -->
+              <div class="absolute bottom-6 right-6 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md p-3.5 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-800 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-600 flex items-center justify-center text-lg font-bold">
+                  <i class="fa-solid fa-camera"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold text-slate-900 dark:text-white">Daily Photo Updates</span>
+                  <span class="text-[10px] text-slate-500 dark:text-slate-400">Real-time GPS & Photos</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK SEARCH WIDGET BAR -->
+    <section class="relative -mt-8 z-20 max-w-6xl mx-auto px-4">
+      <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 shadow-xl border border-slate-200 dark:border-slate-700">
+        <form action="find-sitter.html" method="GET" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-end">
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">Where do you live?</label>
+            <div class="relative">
+              <i class="fa-solid fa-location-dot absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+              <input type="text" name="location" placeholder="City or Zip code" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-teal-500 outline-none">
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">Needed Service</label>
+            <div class="relative">
+              <i class="fa-solid fa-concierge-bell absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+              <select name="service" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-teal-500 outline-none">
+                <option value="all">All Services</option>
+                <option value="house-sitting">House Sitting</option>
+                <option value="pet-boarding">Pet Boarding</option>
+                <option value="pet-sitting">In-Home Pet Sitting</option>
+                <option value="dog-walking">Dog Walking</option>
+                <option value="overnight-care">Overnight Care</option>
+                <option value="home-checkins">Home Visits / Drop-ins</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 dark:text-slate-300 uppercase tracking-wider mb-1.5">Pet Type</label>
+            <div class="relative">
+              <i class="fa-solid fa-dog absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400"></i>
+              <select name="pet" class="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 text-slate-900 dark:text-white text-sm focus:ring-2 focus:ring-teal-500 outline-none">
+                <option value="all">Dogs & Cats</option>
+                <option value="dogs">Dogs Only</option>
+                <option value="cats">Cats Only</option>
+                <option value="birds">Birds & Small Pets</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <button type="submit" class="w-full py-3 px-6 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-extrabold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+              <i class="fa-solid fa-magnifying-glass"></i> Search Sitters
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400 mb-2 block">Our Core Services</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Everything Your Pet & Home Need
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+          Whether you need a full house sitter while traveling or a 30-minute afternoon dog walk, our verified sitters are ready to give your pets royalty treatment.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Service Card 1 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-house-chimney-user"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">House Sitting</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            A trustworthy sitter stays at your home overnight, caring for your pets, watering plants, collecting mail, and maintaining home security.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$45/night</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 2 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-amber-100 dark:bg-amber-900/50 text-amber-600 dark:text-amber-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-hotel"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Pet Boarding</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            Your pet stays as a pampered guest at the sitter's cozy, loving home with personalized attention, play sessions, and home comforts.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$50/night</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 3 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-person-walking-with-cane"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Dog Walking</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            30 or 60-minute energetic neighbourhood walks. Includes live GPS route tracking, pee/poop updates, and water bowl refills.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$25/walk</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 4 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-100 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-moon"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Overnight Care</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            Nighttime companionship in your home. Perfect for anxious pets, senior dogs, or puppies requiring night feedings and soothing care.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$60/night</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 5 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-rose-100 dark:bg-rose-900/50 text-rose-600 dark:text-rose-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-cat"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">In-Home Pet Sitting</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            Daytime care right at your home while you are at work. Includes cuddle sessions, feeding schedules, play routines, and potty breaks.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$35/day</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Service Card 6 -->
+        <div class="bg-white dark:bg-slate-800 rounded-3xl p-8 border border-slate-200/80 dark:border-slate-700 shadow-sm hover:shadow-xl transition-all duration-300 hover-lift group">
+          <div class="w-14 h-14 rounded-2xl bg-sky-100 dark:bg-sky-900/50 text-sky-600 dark:text-sky-400 flex items-center justify-center text-2xl mb-6 group-hover:scale-110 transition-transform">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-2">Home Check-ins</h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+            30-minute drop-in visits for feeding, litter box scooping, fresh water replenishment, medication administration, and quick home check.
+          </p>
+          <div class="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">Starting from <strong class="text-teal-600 dark:text-teal-400 text-base">$20/visit</strong></span>
+            <a href="services.html" class="text-xs font-extrabold text-teal-600 dark:text-teal-400 group-hover:translate-x-1 transition-transform flex items-center gap-1 no-underline">
+              Learn More <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="py-20 bg-slate-100/70 dark:bg-slate-800/40 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400 mb-2 block">Why Paws & Home</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Designed for Ultimate Peace of Mind
+          </h2>
+          <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+            We hold our caregiver network to the highest safety and quality standards in the industry.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-teal-100 dark:bg-teal-900/50 text-teal-600 dark:text-teal-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-user-shield"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">Trusted & Verified Sitters</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Every sitter undergoes mandatory identity verification, nationwide criminal background check, and safety quiz.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-amber-100 dark:bg-amber-900/50 text-amber-600 dark:text-amber-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-lock"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">Secure Online Booking</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Book and pay securely through encrypted channels. Funds are released to sitters only after successful completion.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 dark:bg-emerald-900/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">Affordable Pricing</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                No hidden charges or surprise fees. transparent daily rates starting as low as $20/visit with multi-pet savings.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-indigo-100 dark:bg-indigo-900/50 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">Personalized Pet Care</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Custom care plans tailored to your pet's dietary needs, exercise preferences, medications, and sleep routine.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-rose-100 dark:bg-rose-900/50 text-rose-600 dark:text-rose-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">24/7 Support & Veterinary Line</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Our support team and 24/7 telehealth veterinary line are always on standby to handle emergencies.
+              </p>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-6 rounded-2xl border border-slate-200 dark:border-slate-700 flex items-start gap-4 shadow-sm">
+            <div class="w-12 h-12 rounded-xl bg-sky-100 dark:bg-sky-900/50 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xl shrink-0">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base mb-1">Easy Communication</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Direct in-app messaging, daily photo updates, video clips, and live GPS walk maps delivered directly to your phone.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400 mb-2 block">Simple 4-Step Process</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          How Paws & Home Works
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+          Booking trusted care for your home and pets takes less than 3 minutes.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+        
+        <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 text-center relative z-10 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-teal-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-6 shadow-md shadow-teal-600/30">
+            1
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Search for a Sitter</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+            Enter your location, dates, and required service to browse top-rated local caregivers.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 text-center relative z-10 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-teal-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-6 shadow-md shadow-teal-600/30">
+            2
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Choose Your Sitter</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+            Read verified reviews, view profile badges, and chat directly or schedule a free Meet & Greet.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 text-center relative z-10 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-teal-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-6 shadow-md shadow-teal-600/30">
+            3
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Book & Pay Securely</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+            Confirm dates and pay online. Your payment is held safely until after the service is completed.
+          </p>
+        </div>
+
+        <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 text-center relative z-10 shadow-sm">
+          <div class="w-12 h-12 rounded-full bg-teal-600 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-6 shadow-md shadow-teal-600/30">
+            4
+          </div>
+          <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">Enjoy Peace of Mind</h3>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+            Receive daily photo updates, GPS walk logs, and travel worry-free knowing your pet is in loving hands.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="py-20 bg-slate-100/70 dark:bg-slate-800/40 border-y border-slate-200 dark:border-slate-800">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400 mb-2 block">Customer Stories</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Loved by 10,000+ Pet Parents
+          </h2>
+          <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+            See why pet owners trust Paws & Home when they travel.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex text-amber-400 gap-1 mb-4">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">
+                "Finding Sarah through Paws & Home was a lifesaver! Our Golden Retriever, Milo, instantly fell in love with her. Getting daily photo updates while on vacation gave us complete peace of mind."
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-700">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=150" alt="Amanda K." class="w-12 h-12 rounded-full object-cover border-2 border-teal-500">
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Amanda K.</h4>
+                <span class="text-xs text-slate-500 dark:text-slate-400">Dog Parent • San Francisco</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex text-amber-400 gap-1 mb-4">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">
+                "We needed house sitting for two weeks while abroad. David looked after our house, watered our garden, and gave our senior cat Oliver his daily medication right on schedule. 10/10 service!"
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-700">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="Marcus V." class="w-12 h-12 rounded-full object-cover border-2 border-teal-500">
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Marcus V.</h4>
+                <span class="text-xs text-slate-500 dark:text-slate-400">Cat Parent • Berkeley</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-slate-800 p-8 rounded-3xl border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between">
+            <div>
+              <div class="flex text-amber-400 gap-1 mb-4">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-slate-600 dark:text-slate-300 italic mb-6 leading-relaxed">
+                "As a full-time nurse with long shifts, the mid-day dog walking service is incredible. The live GPS map report showing where my lab mix walked is so cool. Highly recommend!"
+              </p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-100 dark:border-slate-700">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150" alt="Elena R." class="w-12 h-12 rounded-full object-cover border-2 border-teal-500">
+              <div>
+                <h4 class="font-bold text-slate-900 dark:text-white text-sm">Elena R.</h4>
+                <span class="text-xs text-slate-500 dark:text-slate-400">Dog Parent • Oakland</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <span class="text-xs font-extrabold uppercase tracking-widest text-teal-600 dark:text-teal-400 mb-2 block">Got Questions?</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+          Frequently Asked Questions
+        </h2>
+        <p class="text-slate-600 dark:text-slate-300 mt-3 text-base">
+          Find instant answers to common questions about house sitting, boarding, and safety guarantees.
+        </p>
+      </div>
+
+      <!-- FAQ Accordion List -->
+      <div class="space-y-4">
+        
+        <div class="accordion-item bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+          <button type="button" class="accordion-header w-full p-6 text-left font-bold text-slate-900 dark:text-white flex items-center justify-between gap-4 focus:outline-none">
+            <span>How are sitters on Paws & Home background-checked?</span>
+            <i class="fa-solid fa-chevron-down accordion-icon text-teal-600 dark:text-teal-400 transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Every sitter must complete identity verification, a comprehensive nationwide criminal history check, a safety guidelines quiz, and provide professional references before accepting bookings on our platform.
+          </div>
+        </div>
+
+        <div class="accordion-item bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+          <button type="button" class="accordion-header w-full p-6 text-left font-bold text-slate-900 dark:text-white flex items-center justify-between gap-4 focus:outline-none">
+            <span>What happens if my pet needs emergency medical care?</span>
+            <i class="fa-solid fa-chevron-down accordion-icon text-teal-600 dark:text-teal-400 transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            All bookings include 24/7 access to our tele-health veterinary hotline. In case of an urgent emergency, your sitter will immediately transport your pet to your preferred vet or an emergency clinic, backed by our $1M Pet Injury Guarantee.
+          </div>
+        </div>
+
+        <div class="accordion-item bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+          <button type="button" class="accordion-header w-full p-6 text-left font-bold text-slate-900 dark:text-white flex items-center justify-between gap-4 focus:outline-none">
+            <span>Can I schedule a Meet & Greet before booking?</span>
+            <i class="fa-solid fa-chevron-down accordion-icon text-teal-600 dark:text-teal-400 transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Yes! We strongly encourage a free Meet & Greet before your stay. You can chat in-app to arrange a visit at your home or a public park so your pet and sitter get to know each other comfortably.
+          </div>
+        </div>
+
+        <div class="accordion-item bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+          <button type="button" class="accordion-header w-full p-6 text-left font-bold text-slate-900 dark:text-white flex items-center justify-between gap-4 focus:outline-none">
+            <span>What is the cancellation policy?</span>
+            <i class="fa-solid fa-chevron-down accordion-icon text-teal-600 dark:text-teal-400 transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Most sitters offer a Flexible cancellation policy, allowing full refunds for cancellations made at least 48 hours before the stay begins. You can check each sitter’s specific cancellation terms on their profile.
+          </div>
+        </div>
+
+        <div class="accordion-item bg-white dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 overflow-hidden shadow-sm">
+          <button type="button" class="accordion-header w-full p-6 text-left font-bold text-slate-900 dark:text-white flex items-center justify-between gap-4 focus:outline-none">
+            <span>How do I become a pet sitter on Paws & Home?</span>
+            <i class="fa-solid fa-chevron-down accordion-icon text-teal-600 dark:text-teal-400 transition-transform duration-300"></i>
+          </button>
+          <div class="accordion-content px-6 pb-6 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Visit our <a href="become-sitter.html" class="text-teal-600 dark:text-teal-400 font-bold underline">Become a Sitter</a> page, fill out the application form, pass the background check, set your custom rates and availability calendar, and start receiving booking requests!
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-gradient-to-r from-teal-600 to-teal-800 rounded-3xl p-8 sm:p-12 text-white shadow-2xl relative overflow-hidden text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-8">
+        <div class="max-w-xl space-y-3 z-10">
+          <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight">Ready to Find Your Pet’s Perfect Match?</h2>
+          <p class="text-teal-100 text-base">
+            Join thousands of pet owners who enjoy stress-free travel knowing their beloved pets and home are in caring, capable hands.
+          </p>
+        </div>
+        <div class="flex flex-col sm:flex-row gap-3 z-10 w-full sm:w-auto">
+          <a href="find-sitter.html" class="px-8 py-4 rounded-2xl bg-white text-teal-800 font-extrabold text-base shadow-lg hover:bg-teal-50 transition-colors no-underline text-center">
+            Find a Sitter Now
+          </a>
+          <a href="become-sitter.html" class="px-8 py-4 rounded-2xl bg-teal-700/80 hover:bg-teal-700 text-white font-bold text-base border border-teal-400/30 transition-colors no-underline text-center">
+            Join as a Sitter
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-slate-800">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="lg:col-span-2 space-y-4">
+          <a href="index.html" class="flex items-center gap-2.5 no-underline">
+            <div class="w-10 h-10 rounded-2xl bg-teal-500 text-white flex items-center justify-center text-xl font-bold">
+              <i class="fa-solid fa-paw"></i>
+            </div>
+            <span class="text-2xl font-extrabold text-white">Paws<span class="text-teal-400">&</span>Home</span>
+          </a>
+          <p class="text-slate-400 text-xs leading-relaxed max-w-sm">
+            Connecting pet owners with background-verified, loving caregivers for house sitting, pet boarding, dog walking, and drop-in visits.
+          </p>
+          <div class="flex gap-3 text-slate-400 pt-2">
+            <a href="#" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-teal-600 hover:text-white flex items-center justify-center transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-teal-600 hover:text-white flex items-center justify-center transition-colors"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-teal-600 hover:text-white flex items-center justify-center transition-colors"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-teal-600 hover:text-white flex items-center justify-center transition-colors"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Quick Links</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="index.html" class="hover:text-teal-400 transition-colors no-underline">Home</a></li>
+            <li><a href="about.html" class="hover:text-teal-400 transition-colors no-underline">About Us</a></li>
+            <li><a href="services.html" class="hover:text-teal-400 transition-colors no-underline">Services</a></li>
+            <li><a href="find-sitter.html" class="hover:text-teal-400 transition-colors no-underline">Find a Pet Sitter</a></li>
+            <li><a href="become-sitter.html" class="hover:text-teal-400 transition-colors no-underline">Become a Pet Sitter</a></li>
+            <li><a href="pricing.html" class="hover:text-teal-400 transition-colors no-underline">Pricing Plans</a></li>
+            <li><a href="contact.html" class="hover:text-teal-400 transition-colors no-underline">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Services</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li>House Sitting Care</li>
+            <li>Pet Boarding Stay</li>
+            <li>Dog Walking</li>
+            <li>Overnight Pet Sitting</li>
+            <li>In-Home Care</li>
+            <li>Home Check-ins</li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact Info -->
+        <div class="space-y-3">
+          <h4 class="text-xs font-extrabold uppercase tracking-widest text-white">Contact Info</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-teal-400"></i> 123 Bark & Paws Way, SF, CA 94107</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-teal-400"></i> support@pawsandhome.com</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-teal-400"></i> +1 (800) 555-PAWS</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-clock text-teal-400"></i> 24/7 Safety & Support Line</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>&copy; 2026 Paws & Home Network. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-slate-400 no-underline">Privacy Policy</a>
+          <a href="#" class="hover:text-slate-400 no-underline">Terms of Service</a>
+          <a href="#" class="hover:text-slate-400 no-underline">Safety Guarantee</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom Vanilla JS -->
+  <script src="/js/script.js"></script>
+</body>
+</html>
